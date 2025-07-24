@@ -1,3 +1,4 @@
+# [Barovia and its Curses](https://forgottenrealms.fandom.com/wiki/Barovia)
 # Post-Curse Barovia
 
 With the Curse of Stahd finally over, Barovia can flourish and rejoin the land of existence. Strahd has retired to his mansion, not to be seen since the great battle. The land continues to remain darker than others; it also rains more often than it should for the area it's located in, but the citizens and creatures of the land are used to such things. Barovia continues to struggle with its newfound existence. Even after 15 years, the Werewulfs, Vampires, and other creatures of the night are still suspicious of newcomers
