@@ -5,6 +5,7 @@
   * [The Horsemen](./The-Horsemen)
   * [Bregan D'aerthe](./Bregan-D'aerthe)
 * Cities
+  * [Barovia](./Barovia.md)
   * [New Bagua formerly Netheril](./New-Bagua-formerly-Netheril.md)
   * [New Breckenridge](./New-Breckenridge.md)
   * [New Calimport](./New-Calimport.md)
