@@ -43,7 +43,7 @@ Students must acquire their own vehicles if they wish to fully explore the new w
 * [[Breckenridge 2]]
 * [[Breckenridge 3]]
 
-Previous Campaigns:
+Previous Campaign Introductions:
 
 > Breckenridge 1 The School for Gifted Adventurers: The Fall of Tiamat:
 At the Breckenridge School of Gifted Adventurers, located in on Toril in the Sword Coast, we specialize in training beings of various backgrounds and abilities in the art of Adventuring. We aim to provide the most information possible to each of our students in their prospective fields. The Three Philosophies of Breckenridge are Spell Casting, Melee, and, of course, Team Building. With our philosophies in place, any adventuring party will be able to defeat even the most challenging of foes. We begin our Journey in the Team Building class.
