@@ -100,4 +100,13 @@ New Underdark: Much of the Underdark has changed over the last 15 years. Informa
 
 ## Neighboring Cities
 
+* [[New Breckenridge]]
+* [[Netheril/New Bagua]]
+* [[New Calimport]]
+* [[Barovia]]
+* [[New Guantlgrym]]
 * [[New Oakhurst]]
+* [[New Tortuga/Lux]]
+* [[Fil Lac Monastery/Ama Basin/Land of Snow Spirits]]
+* [[New Underdark]]
+* [[New Icewind Dale]]
