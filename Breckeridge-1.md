@@ -1,4 +1,5 @@
 General Breakdown of How Breckenridge 1 went:
+
 Character backstory origins: Martin Chatwin saw into the future and saw our adventurers at the time of his death. Fearing his demise at the hands of these vagabonds he sent for armies to destroy them and their homelands. His armies only succeeded in destroying their homelands as our heroes were able to survive the onslaught for varying reasons. (Update accordingly to the backstories they create)
 
 Professor Eleanor Lipson enters the classroom with a sling spinning in her left hand and a pouch in her right. She hurls a hex pouch at the Beast causing the portal to suck the beast back through "NOOOO!!!!!" He screams. Lisbon then whips a stone from her sling, shattering the mirror portal. The henchmen remain and are moving in on the weakened Dean Fogg. Our party must defeat them in order to save Professor Fogg.
