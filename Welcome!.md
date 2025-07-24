@@ -16,4 +16,3 @@ We are now onto the 6th installment of the Breckenridge world, although we have 
 
 [DPR Move Sheet](https://docs.google.com/spreadsheets/d/1CBj_iCuxEfX55vs9saCCHeCFZ7ywLRLIcMQJjsw0ykI/edit?gid=978472951#gid=978472951)
 
-[Wild Magic Table](https://docs.google.com/spreadsheets/d/1otZw03mGlIM6tNr4N5B7lzPIpQx7uUj2tm6c6gZYoGU/edit?gid=1648087910#gid=1648087910)
