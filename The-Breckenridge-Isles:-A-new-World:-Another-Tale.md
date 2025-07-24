@@ -2,9 +2,9 @@
 
 Welcome to the Breckenridge wiki, where we can do stuff as a group.
 
-## Current Campaign:
-
 * [[Breckenridge Isles: The Advanced Rules]]
+
+## Current Campaign:
 
 ## Breckenridge 6: The Breckenridge Isles:
 
