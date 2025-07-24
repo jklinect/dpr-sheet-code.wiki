@@ -37,3 +37,8 @@ Students must acquire their own vehicles if they wish to fully explore the new w
 * [[The Horsemen]]
 * [[The Queen's Navy]]
 * [[Bregan D'aerthe]]
+
+## Previous Tales and Adventures before the Great Breaking
+* [[Breckeridge 1]]
+* [[Breckenridge 2]]
+* [[Breckenridge 3]]
