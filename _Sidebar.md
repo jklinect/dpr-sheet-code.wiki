@@ -1,6 +1,6 @@
 * [Welcome](./Welcome!)
 * [Campaign: House Rules](./Breckenridge-Isles:-The-Advanced-Rules)
-* [Known Factions](./Known-Factions-and-Groups)
+* [Known Factions]
   * [Queen's Navy](./The-Queen's-Navy)
   * [The Horsemen](./The-Horsemen)
   * [Bregan D'aerthe](./Bregan-D'aerthe)
