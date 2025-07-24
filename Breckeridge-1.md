@@ -1,4 +1,4 @@
-General Breakdown of How Breckenridge 1 went:
+General Breakdown of How Breckenridge 1 went(some thing never happened):
 
 Character backstory origins: Martin Chatwin saw into the future and saw our adventurers at the time of his death. Fearing his demise at the hands of these vagabonds he sent for armies to destroy them and their homelands. His armies only succeeded in destroying their homelands as our heroes were able to survive the onslaught for varying reasons. (Update accordingly to the backstories they create)
 
