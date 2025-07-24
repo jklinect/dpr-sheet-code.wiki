@@ -1,5 +1,7 @@
 General Breakdown of How Breckenridge 1 went(some thing never happened):
 
+`DM Notes`
+
 Character backstory origins: Martin Chatwin saw into the future and saw our adventurers at the time of his death. Fearing his demise at the hands of these vagabonds he sent for armies to destroy them and their homelands. His armies only succeeded in destroying their homelands as our heroes were able to survive the onslaught for varying reasons. (Update accordingly to the backstories they create)
 
 Professor Eleanor Lipson enters the classroom with a sling spinning in her left hand and a pouch in her right. She hurls a hex pouch at the Beast causing the portal to suck the beast back through "NOOOO!!!!!" He screams. Lisbon then whips a stone from her sling, shattering the mirror portal. The henchmen remain and are moving in on the weakened Dean Fogg. Our party must defeat them in order to save Professor Fogg.
@@ -37,15 +39,15 @@ Athlete?
 
 PROBLEMS AROUND THE REALM BULLETIN BOARD:
 
-        1. Tommy Ambermill and his family haven't been seen on their family farm in a few days. So far the ones that were sent to investigate have not returned. (Unknown to the party but this is where the Mind Flayers will arrive)
+1. Tommy Ambermill and his family haven't been seen on their family farm in a few days. So far the ones that were sent to investigate have not returned. (Unknown to the party but this is where the Mind Flayers will arrive)
 
-        2. It is suspected that there will be an attempt on the Mayor's life during an upcoming gala. They have increased security for the event but do not have any information as to who/how/why. (Classic fine dining event with assassination attempt-stop the attack)
+2. It is suspected that there will be an attempt on the Mayor's life during an upcoming gala. They have increased security for the event but do not have any information as to who/how/why. (Classic fine dining event with assassination attempt-stop the attack)
 
-       3. Someone reported seeing ghosts at night in the Oakhurst Cemetary. The Mayor is fearful of the dead rising and needs someone to solve this issue. (Graverobbers are disturbing the dead and causing them to rise. Return the stolen items or the town will be cursed.-Find the robber-Thiefs Guild)
+3. Someone reported seeing ghosts at night in the Oakhurst Cemetary. The Mayor is fearful of the dead rising and needs someone to solve this issue. (Graverobbers are disturbing the dead and causing them to rise. Return the stolen items or the town will be cursed.-Find the robber-Thiefs Guild)
 
-       4. There is a popular pie shop in Oakhurst called Semuanya's Pies. Everybody loves these pies but the shopkeeper has a secret recipe and won't explain what is making them so delicious. Some people are getting suspicious. (Sweeney Todd-Very easy to connect the Barbershop and Pie Shop, you can even see them chopping up bodies through the basement window)
+4. There is a popular pie shop in Oakhurst called Semuanya's Pies. Everybody loves these pies but the shopkeeper has a secret recipe and won't explain what is making them so delicious. Some people are getting suspicious. (Sweeney Todd-Very easy to connect the Barbershop and Pie Shop, you can even see them chopping up bodies through the basement window)
 
-      5. People have gone missing in the Undermarket. Because they are typically poor or criminals, the city guard hasn't paid much attention to the disappearances. (Serial Killer does a jack the ripper/sherlock holmes thing-find a detective module to follow) 
+5. People have gone missing in the Undermarket. Because they are typically poor or criminals, the city guard hasn't paid much attention to the disappearances. (Serial Killer does a jack the ripper/sherlock holmes thing-find a detective module to follow) 
 
 Fogg sends the party to find Irene McAllistair. She is a very powerful Wizard with a penchant for finding rare and destructive items. She will be able to aid you in finding a weapon that can help you destroy The Beast.
 
@@ -229,5 +231,5 @@ Dragon Fire. If you deal fire damage to a creature or flammable object, it start
 
 After they gather all 5 masks and wear them, they confront Tiamat at the top of the Volcano. the ground rumbling louder with every minute. The eruption is imminent. Bahamut and his Servants will arrive to help finish the fight.
  
-
+* [[Breckenridge 1 Player Notes]]
  
