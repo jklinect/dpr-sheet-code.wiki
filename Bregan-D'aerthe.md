@@ -6,4 +6,4 @@ Bregan D'aerthe was primarily a mercenary and mercantile band. Members, both ind
 4. Allies with Bligndenstone(as best as Drow can be allies)
 5. Wealth of knowledge of both surface and Underdark-Underdark knowledge rivals that of the Martin Chatwin Library.
 
-https://travelogue.fandom.com/wiki/Bregan_D%27aerthe
+For more information on the mercenary group: [Bregan D'aerthe](https://travelogue.fandom.com/wiki/Bregan_D%27aerthe)
