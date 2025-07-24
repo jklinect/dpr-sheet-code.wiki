@@ -31,7 +31,7 @@ Students must acquire their own vehicles if they wish to fully explore the new w
 * [[New Icewind Dale]]
 
 ## Known Factions and Groups
-*[[The Mithral Curtain]]
-*[[The Horsemen]]
-*[[The Queen's Navy]]
-*[[Bregan D'aerthe]]
+* [[The Mithral Curtain]]
+* [[The Horsemen]]
+* [[The Queen's Navy]]
+* [[Bregan D'aerthe]]
