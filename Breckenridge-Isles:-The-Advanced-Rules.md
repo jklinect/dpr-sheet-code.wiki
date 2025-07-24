@@ -32,3 +32,9 @@
 ## Sleep/Time Tracking Rules
 
 *   Make sure to track the day and long rest and/or short rest when possible. Awake for too long and exhaustion kicks in, starts to play tricks on the mind.
+
+## Wild Magic Rues
+
+*  Although, Magic has been balanced throughout the realm, some magical items still retain the Wild Magic Properties and can have shocking consequences when they are used.
+
+[Wild Magic Table](https://docs.google.com/spreadsheets/d/1otZw03mGlIM6tNr4N5B7lzPIpQx7uUj2tm6c6gZYoGU/edit?gid=1648087910#gid=1648087910)
