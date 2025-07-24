@@ -1,0 +1,5 @@
+With the Curse of Stahd finally over, Barovia can finally flourish and rejoin the land of existence. Strahd has retired to his mansion, not to have been seen since the great battle. The land continues to remain darker than others, it also rains more often than it should for the area its located but the citizens and creatures of the land are used to such things. Barovia continues to struggle with their newfound existence. Even after 15 years, the Werewulfs, Vampires, and other creatures of the night are still suspicious of newcomers
+
+    Breckenridge is a close ally to Barovia, as the students of Breckenridge were key in breaking their cursed existence.
+    Barovia has built a reputation of having strange and powerful items and spells not seen across the land in 1000s of years.
+    Although Barovia is adjusting to its new existiance, many creatures have a hard time giving up old habits, leading to many visitors to unfortunately go missing
