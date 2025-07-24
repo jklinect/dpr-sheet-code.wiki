@@ -30,3 +30,5 @@ Each city in the Mithral Curtain is known for its unique items and food.
 * [[Fil Lac Monastery, the Ama Basin, the Land of Snow Spirits]]
 * [[New Underdark]]
 * [[New Icewind Dale]]
+
+## Known Factions and Groups
