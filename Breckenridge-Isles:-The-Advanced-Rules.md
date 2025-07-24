@@ -16,7 +16,7 @@
 
 ## Injury Rules
 
-[Lingering Injury Chart](https://docs.google.com/document/d/1cv_H8Ubw8Vk2BAdxinfiU4ulFwMEXKMes1D3lRQvUrs/edit?tab=t.0)
+[Lingering Injury Chart](https://docs.google.com/spreadsheets/d/14NjotGgfC-WLgLPoVkRtR_-XD2rkLPdaVHfl2rSNUdU/edit?gid=1194121139#gid=1194121139)
 
 *   Critical hits landed when a creature has less than 50% health cause a lingering injury. Roll a d100 on the Lingering injury chart to determine outcome.
 *   Falling more than 20 feet requires a dexterity save. On a roll of 1, roll a d100 on the injury chart in addition to the damage received
