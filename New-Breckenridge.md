@@ -1,4 +1,4 @@
-# Breckenridge School
+# Breckenridge Academy
 
 The school has strayed from its previous grandeur and has transitioned into a more humble style. Greesey Peach is Dean of Students and has been excelling at her new position in terms of student development and global outreach. The Mithral Curtain continues to grow under her influence. Captain Dan in association with Franki$Ai have outfitted the school with the safest of measures. Students have never felt safer.
 
