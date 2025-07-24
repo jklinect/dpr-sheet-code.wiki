@@ -770,211 +770,126 @@ What Happened / tldr?
 
     The party continues their way through the cave dungeon.
     They encountered a beholder and a mimic, which they vanquish, and acquire the Shadowblade.
+# Breckenridge Game Log
 
-Main Quests
+## Main Quests
 
-    Find Martin Chatwin and stop him/return the tome he stole.
+- Find Martin Chatwin and stop him/return the tome he stole.
 
-Side Quests
+## Side Quests
 
-    Rescue the Ambermills and escape the Underdark.
-    Suspected attempt on mayor's life during upcoming gala.
-    Someone reported seeing ghosts at Oakhurst cemetery.
-    Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
-    People gone missing in the undermarket of Oakhurst.
+- Rescue the Ambermills and escape the Underdark.
+- Suspected attempt on mayor's life during upcoming gala.
+- Someone reported seeing ghosts at Oakhurst cemetery.
+- Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
+- People gone missing in the undermarket of Oakhurst.
 
-Granular Game Log
-Oakhurst
-Cave Dungeon
+---
 
-    The party re-enters the stairs, previously thought solved. Plan is to use it to get to the Fey Room.
-    The party succeeds in doing the stair puzzle, except for Franky, who disappears. The rest emerge from some stairs with a good fragrance. One of honeycombs. There's a purply mist in the room.
-    Franky winds up in another room. Seemingly a death room, from the stench in the air, but manages to make his way to us.
-    Jon pushes a skeleton over, it gets back up and throws him into the party - the room goes black. Franky is still separated across the darkness.
-    The party moves down a hallway guarded by a strange figure.
-    Jon attempts to perform an act of great evil for a face on a door, to get the door open. He attacks Hawkinson, and a fight ensues between Hawkinson/Tom and Jon, the former ultimately prevailing.
-    Jon, in death, breaks his curse and returns as Jon The White/a good character.
-    The party finds themselves in a treasure room, with a beholder on one side and a pile of treasure on the other. The beholder wakes up when Tatum yells to the party, and it subsequently attacks the party, alongside a mimic.
-    [Team rolls initiative/large fight begins.]
-    The party, after vanquishing the monsters, discover they are holding [Shadowblade](https://www.dndbeyond.com/magic-items/5194188-shadowblade). The sword explains the party gets to kill a God - Cyric.
+## Granular Game Log
 
-DAY 8
-What Happened / tldr?
+### Oakhurst  
+**Cave Dungeon**
 
-    The party summoned Cyric, the God of lies, and bested him in an epic battle.
-    the party returned to the college and learn of Chatwin's master plan - to summon a dragon from Avernus in the Sunless Citadel.
-    Irene steals one of the ingredients needed to summon the dragon and darts through the mirror.
+- The party re-enters the stairs, previously thought solved. Plan is to use it to get to the Fey Room.
+- The party succeeds in doing the stair puzzle, except for Franky, who disappears. The rest emerge from some stairs with a good fragrance. One of honeycombs. There's a purply mist in the room.
+- Franky winds up in another room. Seemingly a death room, from the stench in the air, but manages to make his way to us.
+- Jon pushes a skeleton over, it gets back up and throws him into the party - the room goes black. Franky is still separated across the darkness.
+- The party moves down a hallway guarded by a strange figure.
+- Jon attempts to perform an act of great evil for a face on a door, to get the door open. He attacks Hawkinson, and a fight ensues between Hawkinson/Tom and Jon, the former ultimately prevailing.
+- Jon, in death, breaks his curse and returns as Jon The White/a good character.
+- The party finds themselves in a treasure room, with a beholder on one side and a pile of treasure on the other. The beholder wakes up when Tatum yells to the party, and it subsequently attacks the party, alongside a mimic.
+- [Team rolls initiative/large fight begins.]
+- The party, after vanquishing the monsters, discover they are holding [Shadowblade](https://www.dndbeyond.com/magic-items/5194188-shadowblade). The sword explains the party gets to kill a God - Cyric.
 
-Main Quests
+---
 
-    Find Martin Chatwin and stop him/return the tome he stole.
+## DAY 8
 
-Side Quests
+### What Happened / tldr?
 
-    Rescue the Ambermills and escape the Underdark.
-    Suspected attempt on mayor's life during upcoming gala.
-    Someone reported seeing ghosts at Oakhurst cemetery.
-    Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
-    People gone missing in the undermarket of Oakhurst.
+- The party summoned Cyric, the God of lies, and bested him in an epic battle.
+- the party returned to the college and learn of Chatwin's master plan - to summon a dragon from Avernus in the Sunless Citadel.
+- Irene steals one of the ingredients needed to summon the dragon and darts through the mirror.
 
-Granular Game Log
-Oakhurst
-Cave Dungeon
+---
 
-    The party walks into a room that smells like a bake shop, there's light dancing around.
-    The party comes across the original skeleton that Jon kicked off the piano, and he plays some piano with Ali. He offers the team safe passage to anywhere.
-    [Everyone teleports magically to Breckenridge, and slams right into the middle of Dean Fogg's office.]
+## Main Quests
 
-Breckenridge
-College
+- Find Martin Chatwin and stop him/return the tome he stole.
 
-    Dean Fogg is reading a copy of the Martin journal, while Irene is minor mending the broken mirror.
-    After telling them they got the Shadowblade, they are dismissed to rest before continuing.
-    [The party hunkers down for the night, and advances to level 13.]
-    Fogg talks about the plan to kill Cyric, and goes on about a summoning circle, slightly modified from one to summon demons (heavily modified), that brings the God, and his realm, into a tight little area in the current realm, so that you can kill him technically in his realm.
-    Irene says she's going to hold the summoning circle up/open for us.
-    End goal with Cyric is to get an amulet we need off of him.
-    Jon creates a palace for the party to surprise Cyric in, and they enter it.
-    Irene opens the portal in the summoning circle. A man in a throne, Cyric, shows up.
-    The team, after a failed negotiation attempt to get him to surrender the amulet, end up fighting him.
-    [Team rolls initiative/fight begins.]
-        During the fight, Cyric disappaers from the middle of a brawl, only to re-appear behind Irene, and stabs her in the back.
-        Tatum slams his axe into Cyric's neck, delivering the killing blow, shortly thereafter.
-    The party recovers a [Polymorph Blade, Scimitar](https://www.dndbeyond.com/magic-items/351917-polymorph-blade) and a [Rhinemann Ultra](https://www.dndbeyond.com/magic-items/5136551-rhinemann-ultra) from the corpse.
-    The party syncs up with Irene and Fogg after. They explain that they determined Chatwin is trying to summon a dragon from Avernus, and that will require two parts of Vecna (an eye and a hand).
-    Irene snags the hand and bolts through the mirror, and the mirror fractures.
+## Side Quests
 
-DAY 9
-What Happened / tldr?
+- Rescue the Ambermills and escape the Underdark.
+- Suspected attempt on mayor's life during upcoming gala.
+- Someone reported seeing ghosts at Oakhurst cemetery.
+- Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
+- People gone missing in the undermarket of Oakhurst.
 
-    The party heads to Oakhurst, and teams up with Mophir while heading into a mausoleum.
-    They fought an army of mind flayers attempting to create an Elder Brain Dragon.
-    They end up fighting Yvonne again.
+---
 
-Main Quests
+### Granular Game Log
 
-    Find Martin Chatwin and stop him/return the tome he stole.
+#### Oakhurst  
+**Cave Dungeon**
 
-Side Quests
+- The party walks into a room that smells like a bake shop, there's light dancing around.
+- The party comes across the original skeleton that Jon kicked off the piano, and he plays some piano with Ali. He offers the team safe passage to anywhere.
+- [Everyone teleports magically to Breckenridge, and slams right into the middle of Dean Fogg's office.]
 
-    Rescue the Ambermills and escape the Underdark.
-    Suspected attempt on mayor's life during upcoming gala.
-    Someone reported seeing ghosts at Oakhurst cemetery.
-    Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
-    People gone missing in the undermarket of Oakhurst.
+---
 
-Granular Game Log
-Breckenridge
-College
+#### Breckenridge  
+**College**
 
-    [game time: roughly 8am]
-    Fogg exclaims he didn't think Irene was a traitor, casts a portal, steps through, comes back hammered, drops off a cauldron, says "start reaching in there and pulling things out" and leaves through the portal.
-    Tom drops mage hand in the cauldron and pulls something out.
-        Roll (d20): 4
-        He grips onto something with a sizable weight and pulls it out - a horse's saddle emerges from the cauldron. The [saddle of the cavalier](https://gist.github.com/jklinect/51aa8e50d61c02932cc8096828ab0cb2#day-1).
-    Ali gets an item upgrade also, gaining an [Ali of Bagua Cloak of Fireflies().
-    Jon feels a stiff object poking him in his thigh, and pulls out a [Dead Man's Flute](https://gist.github.com/jklinect/51aa8e50d61c02932cc8096828ab0cb2#day-1).
-    Tatum sees powder form around his arms, and metallic bracers form around his forearms - the [Great Guard's Bracers](https://gist.github.com/jklinect/51aa8e50d61c02932cc8096828ab0cb2#day-1).
-    The hand dives in again.
-        Roll (d20): 7
-        The hand pulls out a set of armor - a leather skin armor. The skin isn't human form, almost for a gollum.
-    Fogg comes back, says he brought back anything of value from Irene's room.
-        They present: [Cloak of Arachnida](https://gist.github.com/jklinect/51aa8e50d61c02932cc8096828ab0cb2#day-1), a book on building an iron golem, and some pages that were loosely torn out of the journal.
-    Ali reads the papers - Irene was a double agent, only a few knew about that - she was trying to goad students at the college to join the cult.
-        Back when they first found Martin, he was a child and his family had been slain by bandits.
-    Fogg explains he was part of the dragon cult previously, and left it to come to the college. His time did not overlap with Irene.
-    The person they plan to resurrect from the dead was last located in the Sunless Citadel.
-    [The party heads off to a swamp east of Oakhurst.]
+- Dean Fogg is reading a copy of the Martin journal, while Irene is minor mending the broken mirror.
+- After telling them they got the Shadowblade, they are dismissed to rest before continuing.
+- [The party hunkers down for the night, and advances to level 13.]
+- Fogg talks about the plan to kill Cyric, and goes on about a summoning circle, slightly modified from one to summon demons (heavily modified), that brings the God, and his realm, into a tight little area in the current realm, so that you can kill him technically in his realm.
+- Irene says she's going to hold the summoning circle up/open for us.
+- End goal with Cyric is to get an amulet we need off of him.
+- Jon creates a palace for the party to surprise Cyric in, and they enter it.
+- Irene opens the portal in the summoning circle. A man in a throne, Cyric, shows up.
+- The team, after a failed negotiation attempt to get him to surrender the amulet, end up fighting him.
+- [Team rolls initiative/fight begins.]
+  - During the fight, Cyric disappaers from the middle of a brawl, only to re-appear behind Irene, and stabs her in the back.
+  - Tatum slams his axe into Cyric's neck, delivering the killing blow, shortly thereafter.
+- The party recovers a [Polymorph Blade, Scimitar](https://www.dndbeyond.com/magic-items/351917-polymorph-blade) and a [Rhinemann Ultra](https://www.dndbeyond.com/magic-items/5136551-rhinemann-ultra) from the corpse.
+- The party syncs up with Irene and Fogg after. They explain that they determined Chatwin is trying to summon a dragon from Avernus, and that will require two parts of Vecna (an eye and a hand).
+- Irene snags the hand and bolts through the mirror, and the mirror fractures.
 
-Oakhurst
-Town
 
-    [game time: roughly sunset]
-    There's an odd amount of people out and about as you pass by the main town, dazed and zombie-like. Others seem to be trying to get their attention.
-    Mophir shows up and asks Tom to recruit the party for assistance.
-        The mistress has gone missing, and the dead are about to rise again. The people in a trance are going to turn soon.
-        We need to return Tiamat's consort, and her ruby, to their resting place.
-    Mophir was also once part of the dragon cult, but some lady helped him change his ways.
-    Tatum suggests going to the thieves guild, to learn more about the ruby.
-    [The party heads off to the mayor's house to steal the ruby, while Tatum stays back to go to the thieves guild.]
+# Breckenridge Game Log
 
-[1/2] Mayor's House (Party, minus Tatum)
+## DAY 9
 
-    The butler answers the door and leads us to the mayor.
-    The mayor invites the party in. Hawkinson demands the mayor surrender the ruby, or be phase shifted out of existence, and does just that with a successful phase shift. They gain the ruby and leave out the side door.
-    meanwhile...
+### What Happened / tldr?
 
-[2/2] Thieves Guild (Tatum)
+- The party heads to Oakhurst, and teams up with Mophir while heading into a mausoleum.
+- They fought an army of mind flayers attempting to create an Elder Brain Dragon.
+- They end up fighting Yvonne again.
 
-    Tatum tells the thieves guild he has an urgent message regarding the ruby. They invite him in. They discuss the gem and he returns, meeting the team at the center of town..
+### Main Quests
 
-Center of Town
+- Find Martin Chatwin and stop him/return the tome he stole.
 
-    Mophir meets up with them in town, and they head to the mausoleum.
+### Side Quests
 
-Mausoleum
+- Rescue the Ambermills and escape the Underdark.
+- Suspected attempt on mayor's life during upcoming gala.
+- Someone reported seeing ghosts at Oakhurst cemetery.
+- Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
+- People gone missing in the undermarket of Oakhurst.
 
-    He explains his mistress was kept downstairs. The party takes a magic carpet down a large hole.
-    They cross across a bridge over lava, and find a grand door, with a laughing face above it - "THE KINGDOM OF GONTLEGRIM"
-    Hawkinson places a flame over the face, it consumes the flame and the doors open. The party enters a large cave system.
-        It's essentially a ghost town.
-    Mophir leads us down a hallway, into another tunnel, and at the end, we hear a rumbling / roaring. We see a grand entrance on the other side of a bridge, in the center of that we see a dracolich, surrounded by a mind flayer army, and they're trying to mount an elder brain onto the back of the dracolich.
-    The dracolich is actually the consort. The ruby is her phylactery.
-    As the party is scheming, Tatum pulls a Leeroy Jenkins and charges into battle.
-    [Team rolls initiative/fight begins.]
-        During the fight, Mophir explains to Ali that, if he can separate the dracolich from the rest of the mind flayers, he can calm her down.
-    A woman, with disheveled blonde hair, runs into the fight, and calms the mind flayers down - they stop and start staring at her, effectively ending the fight.
-    Mophir identifies her as Lady Gremlock, and she explains that Fogg asked her for her assistance.
-    The party is informed they must continue through the Underdark to return.
-    An army of mind flayers lines the way out of the Underdark.
+---
 
-Center of Town
+### Granular Game Log
 
-    [game time: roughly daytime/late morning]
-    The town is bustling with activity.
-    [Perception 20] Things don't appear quite as they seem - people seem to be going through the same robotic motions, and a sense of dread creeps over the party.
-    The surrounding area dissolves, as if the seams of a screensaver dissolve, and it gets very dark/dim - it's now nighttime. Oakhurst is in flames, it looks completely ransacked.
-    Sitting in the center of the town square, where we found the mayor, is Yvonnel, the dark elf - one very familiar, sitting in a giant adamantine spider throne. Driders emerge, and appear to be what remains of Yvonnel's daughters morphed into driders.
-    [Team rolls initiative/fight begins.]
-    Mophir appears and stabs Yvonne in the back towards the end of the fight.
+#### Breckenridge  
+**College**
 
-DAY 10
-What Happened / tldr?
-
-    The party heads off to the swamps to try and stop Martin Chatwin.
-    They encounter the abashai from earlier, and some friends, emerging victorious after fighting them.
-
-Main Quests
-
-    Find Martin Chatwin and stop him/return the tome he stole.
-
-Side Quests
-
-    Rescue the Ambermills and escape the Underdark.
-    Suspected attempt on mayor's life during upcoming gala.
-    Someone reported seeing ghosts at Oakhurst cemetery.
-    Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
-    People gone missing in the undermarket of Oakhurst.
-
-Granular Game Log
-Oakhurst
-Center of Town
-
-    [team starts mid-fight]
-    A cockatrice shows up, a man throws the Yvonne onto it, and they ride away, leaving behind a sword.
-    Bockmae is let out of his cage, forgives Franky/Tom for their debt(?).
-    The party sleeps in the mayor's house for the night, and gains 2 levels.
-    After much deliberation, the party heads off to the swamps.
-
-Swamps / Caves
-
-    We see a sign "CAVES THIS WAY" as we encounter a fence post.
-    Franky and his golem get caught up in the river, by tentacles. Tom and Ali follow after him. The rest get stuck in a maze, and successfully solve it.
-    Franky winds up in a pool at the bottom of the river. Tom flies into the cave where they emerged after casting invisibility. There's a banner with a familiar name on it next to a lizard captain, a green abishai and a red abishai (the one banished earlier via Plane Shift).
-    [History 15] The name happens to be the people related to the meat pies.
-    As the party walks into the encounter, there appears a mirror with Martin Chatwin yelling at the abashais about the pie shop town takeover failure.
-    [Team rolls initiative/fight begins.]
-    We see some glowing orbs in the cave, we see some potions lying around, we see amirror in the corner and we see an orb with a rose sitting in the center. Over by the dragon skull on the wall, the plaque that says semiyana, it has writing underneath it in draconic.
-    [Draconic Transformation] "Speak friend to subdue the guardian."
-    Franky says "friend" in draconic, some writing on the wall lights up and fades away.
-    [Investigation] We find some papers that explain Martin's plan, why he was using lizardfolk to do stuff, what they were gonna do with Semiyana.
+- [game time: roughly 8am]  
+  - Fogg exclaims he didn't think Irene was a traitor, casts a portal, steps through, comes back hammered, drops off a cauldron, says "start reaching in there and pulling things out" and leaves through the portal.
+  - Tom drops mage hand in the cauldron and pulls something out.
+    - Roll (d20): 4  
+      He grips onto something with a sizable weight and pulls it out - a horse's saddle emerges from the cauldron. The [saddle of the cavalier](https://gist.github.com/jklinect/51aa8e50d61c02932cc8)
