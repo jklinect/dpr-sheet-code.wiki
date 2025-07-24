@@ -21,7 +21,7 @@ Each city in the Mithral Curtain is known for its unique items and food.
 ## Neighboring Cities
 
 * [[New Breckenridge]]
-* [[New Bagua/Netheril]]
+* [[New Bagua formerly Netheril]]
 * [[New Calimport]]
 * [[Barovia]]
 * [[New Guantlgrym]]
