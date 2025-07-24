@@ -11,4 +11,6 @@ The other part of this is the Wiki for one of our campaign worlds: **Breckenridg
 We are now onto the 6th installment of the Breckenridge world, although we have to skip Breck 3.5, Breck 4, and Breck 5 until we can get the entire Group of 8 (7 players 1 DM) back into play.
 
 **Current Party Count**: 5 players, 1 DM.
+[DPR Sheet](https://docs.google.com/spreadsheets/d/1WTOgF6mWZq-tbtlJpcK_7l2IWFkEZc63zD8_45c_rDk/edit?gid=1329118592#gid=1329118592)
+[DPR Move Sheet](https://docs.google.com/spreadsheets/d/1CBj_iCuxEfX55vs9saCCHeCFZ7ywLRLIcMQJjsw0ykI/edit?gid=978472951#gid=978472951)
 
