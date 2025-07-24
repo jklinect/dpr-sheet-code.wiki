@@ -1,43 +1,43 @@
 DAY 1
 What Happened / tldr?
 
-    Group was attacked during class by a former student. Now tasked with stopping him.
-    Decided to investigate the pie mystery in town.
-    Figured out through some persuasion/investigation that the secret ingredient was human meat.
-    Attempted to bait them with a disguised teammate, fought them in the house they process meat in.
-    Figured out they cursed the meat with a charm, solved the mystery of the pies and homeless people going missing.
+Group was attacked during class by a former student. Now tasked with stopping him.
+* Decided to investigate the pie mystery in town.
+* Figured out through some persuasion/investigation that the secret ingredient was human meat.
+* Attempted to bait them with a disguised teammate, fought them in the house they process meat in.
+* Figured out they cursed the meat with a charm, solved the mystery of the pies and homeless people going missing.
 
 Main Quests
 
-    Find Martin Chatwin and stop him/return the tome he stole.
+Find Martin Chatwin and stop him/return the tome he stole.
 
 Side Quests
 
-    Tommy Ambermill and his family are missing.
-    Suspected attempt on mayor's life during upcoming gala.
-    Someone reported seeing ghosts at Oakhurst cemetery.
-    Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
-    People gone missing in the undermarket of Oakhurst.
+* Tommy Ambermill and his family are missing.
+* Suspected attempt on mayor's life during upcoming gala.
+* Someone reported seeing ghosts at Oakhurst cemetery.
+* Popular pie shop in Oakhurst (Semoyana's Pies) serves people. Stop them/prove it.
+* People gone missing in the undermarket of Oakhurst.
 
 Granular Game Log
 At Breckenridge
 Classroom
 
-    Start in class w/ Henry Fogg as Dean/Teacher.
-    Class today is on teamwork.
-    Bardic Hour starts, music starts playing.
-    Thing crawls through mirror, changes music, freezes everyone/teacher.
-    Breaks teachers hands/crinkles them, rips his tongue out.
-    Kobolds/yuan-tis/lizardfolk run in.
-    Professor runs in, blasts unknown assailant into mirror as they get shot out of room.
-    [Initiative/fight happens.]
-    After fight, new professor came in (Lisbin), starts patching up the Dean/healing his hands
-    Dean tells us this was a former student (Martin Chatwin), he's become more powerful than they could possibly imagine
-        Inconclusive if he's comin back from the mirror or not.
-    Former student stole books, tome of sunless citadel.
-    One professor (Irene) could help but they've gone to some other place (??).
-    Dean explains we'll need equipment (go to armory) before we can go to library.
-    Balka/Balsha are armormen masters of school, can give us equipment to help us get down there.
+* Start in class w/ Henry Fogg as Dean/Teacher.
+* Class today is on teamwork.
+* Bardic Hour starts, music starts playing.
+* Thing crawls through mirror, changes music, freezes everyone/teacher.
+* Breaks teachers hands/crinkles them, rips his tongue out.
+* Kobolds/yuan-tis/lizardfolk run in.
+* Professor runs in, blasts unknown assailant into mirror as they get shot out of room.
+* [Initiative/fight happens.]
+* After fight, new professor came in (Lisbin), starts patching up the Dean/healing his hands
+* Dean tells us this was a former student (Martin Chatwin), he's become more powerful than they could possibly imagine
+1. Inconclusive if he's comin back from the mirror or not.
+* Former student stole books, tome of sunless citadel.
+* One professor (Irene) could help but they've gone to some other place (??).
+* Dean explains we'll need equipment (go to armory) before we can go to library.
+* Balka/Balsha are armormen masters of school, can give us equipment to help us get down there.
 
 Hallway
 
