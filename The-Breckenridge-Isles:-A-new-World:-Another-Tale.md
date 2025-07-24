@@ -16,7 +16,6 @@ Dean Greasy Peach has come under scrutiny recently due to her lax punishment for
 
 Students must acquire their own vehicles if they wish to fully explore the new world; otherwise, they must gain the attention of Felonious in order to secure passage to his secret treasures. Otherwise, students may fast travel to known locations using the school's Jammer Rails, a series of magical railroads that allow for faster-than-normal means of travel across great distances. 
 
-Each city in the Mithral Curtain is known for its unique items and food.
 
 ## Neighboring Cities
 
@@ -32,3 +31,7 @@ Each city in the Mithral Curtain is known for its unique items and food.
 * [[New Icewind Dale]]
 
 ## Known Factions and Groups
+*[[The Mithral Curtain]]
+*[[The Horsemen]]
+*[[The Queen's Navy]]
+*[[Bregan D'aerthe]]
