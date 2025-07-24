@@ -1,14 +1,14 @@
 Factions:
 
-    The Horsemen
-    The Queen's Navy
-    Bregan D'aerthe
-    The Mithral Curtain
-        Breckenridge
-        Barovia
-        Calimport
-        Guantlgrym
-        Oakhurst
+The Horsemen
+The Queen's Navy
+Bregan D'aerthe
+The Mithral Curtain
+    Breckenridge
+    Barovia
+    Calimport
+    Guantlgrym
+    Oakhurst
 
 **Queen's Navy:** Nobody knows where "The Queen" came from other than somewhere far to the west. She arrived at the Breckenridge Isles with a massive Navy in tow. She quickly began taking over territories, islands, and Oceans from smaller pirate gangs. She even used the mercenary group Bregan D'aerthe against The Horsemen in a few battles, provoking a war between the two groups. Nobody has seen the Queen in person other than Big L. So far, the only negotiations and conversations have been done through her generals and servants. The first run-in with The Horsemen was when the Queen and her Navy were docking in Tortuga for the first time. While the Queen met with Big L, the Horsemen worked on their reputation of being the best ship thieves in all the Isles.
 
