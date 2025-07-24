@@ -33,11 +33,12 @@ Neifion the Lord of Bats: Neifion wants to expand his land due to his growing ar
 
 The Prince of Cold: Known only by that name. He covets Bruce's great weapon, the one that sliced through not only Tasha but also Alistor the Great Temper. Icingdeath is the blade's name and the Prince is seething with hatred and anger because a low-level being such as Bruce is wielding a weapon only fit for true gods. Secret: The Prince is afraid/weak to fire, and rarely leaves his castle because of the fear of "melting". Any time he leaves his castle he brings his Jar of Glacial Waters to continuously keep him cold and heal him.
 
-                              Rewards: Jar of glacial Waters: Drinker gains immunity to cold for 24 hours and is healed 10 HP (if health is full it turns into temp HP until effects are over) per round for 24 hours. (Refillable only with the Ancient Glacial waters in the Prince of Cold's kingdom), If this liquid gets on the skin directly, the waters turn to ice and the creature becomes frozen. DC 15 Str Save.
+* Rewards: 
+1. Jar of glacial Waters: Drinker gains immunity to cold for 24 hours and is healed 10 HP (if health is full it turns into temp HP until effects are over) per round for 24 hours. (Refillable only with the Ancient Glacial waters in the Prince of Cold's kingdom), If this liquid gets on the skin directly, the waters turn to ice and the creature becomes frozen. DC 15 Str Save.
 
-Hallucinogenic Honey: Causes wild hallucinations if the wrong dosage taken, Con 15 save or becomes "confused" and starts attacking the nearest creature. Under correct dosage it cures 2 exhaustion levels and gives the creautre advantage on next attack. Jar can be refilled in Fillery.
+2. Hallucinogenic Honey: Causes wild hallucinations if the wrong dosage taken, Con 15 save or becomes "confused" and starts attacking the nearest creature. Under correct dosage it cures 2 exhaustion levels and gives the creautre advantage on next attack. Jar can be refilled in Fillery.
 
-Longsword of Bat Summoning: +2 to attack rolls/damage,  can cast Insect(Bat) Plague(scales with player level) as a bonus action.
+3. Longsword of Bat Summoning: +2 to attack rolls/damage,  can cast Insect(Bat) Plague(scales with player level) as a bonus action.
 
 Dwarven Pockets Run Deep: 
 
