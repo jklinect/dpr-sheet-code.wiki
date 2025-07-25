@@ -1,6 +1,6 @@
 * [Welcome](./Welcome!)
  * Current Campaign
-  * [Breckenridge 6: The Breckenridge Isles: A New World: Another Tale](./The-Breckenridge-Isles:-A-new-World:-Another-Tale)
+  * [Breckenridge 6: The Breckenridge Isles: A New World: Another Tale](./The-Breckenridge-Isles:-A-New-World:-Another-Tale)
 * Advanced Rules
   * [Campaign: House Rules](./Breckenridge-Isles:-The-Advanced-Rules)
 * Known Factions
