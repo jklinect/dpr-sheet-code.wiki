@@ -26,13 +26,15 @@
 ## Broken Item Rules
 
 *   Cheap items can break at inopportune times
-*   Weapons, armor, and shields can receive damage during battles. Over time, this can cause them to break unless repaired/treated. (Salt water is an enemy of any material)
+*   Weapons, armor, and shields can receive damage during battles. Over time, this can cause them to break unless repaired/treated. (Salt water is an enemy of any material.)
 *   Wild Shape form takes damage to fur/scales. If a lot of damage is taken and not cared for, the wild shape form could be perceived as having a disease. The fur/scales of the beast can be repaired via animal handling over long/short rests or via a Beastmaster.
 
 ## Sleep/Time Tracking Rules
 
-*   Make sure to track the day and long rest and/or short rest when possible. Awake for too long and exhaustion kicks in, starts to play tricks on the mind.
+*   Make sure to track the day and long rest and/or short rest when possible. Awake for too long, and exhaustion kicks in, starts to play tricks on the mind.
 
-## Wild Magic Rues
+## Wild Magic Rules
 
-*  
+*  Although Wild Magic has been balanced throughout Toril, some magical items retain their Wild Magic properties, causing some shocking effects when used. Not only that, but Wild Magic still exists in other realms.
+
+[Wild Magic Table](https://docs.google.com/spreadsheets/d/1otZw03mGlIM6tNr4N5B7lzPIpQx7uUj2tm6c6gZYoGU/edit?usp=gmail_thread)
