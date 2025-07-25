@@ -1,7 +1,8 @@
 * [Welcome](./Welcome!)
-* Current Campaign
-* [Breckenridge 6: The Breckenridge Isles: A New World: Another Tale](./The-Breckenridge-Isles:-A-new-World:-Another-Tale)
-* [Campaign: House Rules](./Breckenridge-Isles:-The-Advanced-Rules)
+ * Current Campaign
+  * [Breckenridge 6: The Breckenridge Isles: A New World: Another Tale](./The-Breckenridge-Isles:-A-new-World:-Another-Tale)
+* Advanced Rules
+  * [Campaign: House Rules](./Breckenridge-Isles:-The-Advanced-Rules)
 * Known Factions
   * [The Mithral Curtain](./The-Mithral-Curtain)
   * [Queen's Navy](./The-Queen's-Navy)
