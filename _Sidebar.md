@@ -19,5 +19,5 @@
 * Past Campaigns
   * [Breckenridge 1: The Fall of Tiamat](./Breckenridge-1:-The-School-for-Gifted-Adventurers)
     * [Player Notes](./Breckenridge-1-Player-Notes)
-  * [Breckenridge 2: THe Battle of the God's](./Breckenridge-2:-The-Search-for-more-Breckening)
-  * [Breckenridge 3: ](./Breckenridge-3:-Oakhurst-Drift:-The-Fast-and-the-Br3ck3nridg3)
+  * [Breckenridge 2: The Battle of the God's](./Breckenridge-2:-The-Search-for-more-Breckening)
+  * [Breckenridge 3: The Battle of Vecnabbadon and the Great Sundering ](./Breckenridge-3:-Oakhurst-Drift:-The-Fast-and-the-Br3ck3nridg3)
