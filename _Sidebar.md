@@ -2,7 +2,7 @@
 * Current Campaign
   * [Breckenridge 6: The Breckenridge Isles: A New World: Another Tale](./The-Breckenridge-Isles:-A-New-World:-Another-Tale)
     * [Player Characters]
-     *[Player CHaracters](./Player-Characters)
+     * [Player CHaracters](./Player-Characters)
   * [Advanced (House) Rules](./Breckenridge-Isles:-The-Advanced-Rules)
 * Known Factions
   * [The Mithral Curtain](./The-Mithral-Curtain)
