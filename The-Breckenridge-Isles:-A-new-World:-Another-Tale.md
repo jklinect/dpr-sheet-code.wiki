@@ -2,8 +2,6 @@
 
 Welcome to the Breckenridge wiki, where we can do stuff as a group.
 
-* [[Breckenridge Isles: The Advanced Rules]]
-
 ## Current Campaign:
 
 ## Breckenridge 6: The Breckenridge Isles:
@@ -20,25 +18,7 @@ Dean Greasy Peach has come under scrutiny recently due to her lax punishment for
 
 Students must acquire their own vehicles if they wish to fully explore the new world; otherwise, they must gain the attention of Felonious in order to secure passage to his secret treasures. Otherwise, students may fast travel to known locations using the school's Jammer Rails, a series of magical railroads that allow for faster-than-normal means of travel across great distances. 
 
-## Neighboring Cities
-
-* [[New Breckenridge]]
-* [[New Bagua formerly Netheril]]
-* [[New Calimport]]
-* [[Barovia]]
-* [[New Guantlgrym]]
-* [[New Oakhurst]]
-* [[New Tortuga and Lux]]
-* [[Fil Lac Monastery, the Ama Basin, the Land of Snow Spirits]]
-* [[New Underdark]]
-* [[New Icewind Dale]]
-
-## Known Factions and Groups
-
-* [[The Mithral Curtain]]
-* [[The Horsemen]]
-* [[The Queen's Navy]]
-* [[Bregan D'aerthe]]
+* [[Breckenridge Isles: The Advanced Rules]]
 
 ## Previous Tales and Adventures before the Great Breaking
 
