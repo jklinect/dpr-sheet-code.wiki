@@ -1,8 +1,6 @@
 # Breckenridge: The School for Gifted Adventurers
 
-Welcome to the Breckenridge wiki, where we can do stuff as a group.
-
-# Current Campaign
+## Current Campaign
 
 ### Breckenridge 6: The Breckenridge Isles
 
