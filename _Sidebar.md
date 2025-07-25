@@ -1,6 +1,7 @@
 * [Welcome](./Welcome!)
 * [Campaign: House Rules](./Breckenridge-Isles:-The-Advanced-Rules)
 * Known Factions
+  * [The Mithral Curtain](./The Mithral Curtain)
   * [Queen's Navy](./The-Queen's-Navy)
   * [The Horsemen](./The-Horsemen)
   * [Bregan D'aerthe](./Bregan-D'aerthe)
