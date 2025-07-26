@@ -21,3 +21,7 @@ We are now onto the 6th installment of the Breckenridge world, although we have 
 [DPR Move Sheet](https://docs.google.com/spreadsheets/d/1CBj_iCuxEfX55vs9saCCHeCFZ7ywLRLIcMQJjsw0ykI/edit?gid=978472951#gid=978472951)
 
 [Slot Machine of Holding](https://smoh.me/)
+
+[Slot Machine Items csv.csv](https://github.com/user-attachments/files/21447175/Items.1.csv)
+
+
