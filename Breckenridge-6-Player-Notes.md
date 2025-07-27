@@ -1,0 +1,1 @@
+This Page is for the Players of Breckenridge 6 to keep accurate and detailed notes to gain inspiration. Whoever has the best notes gets the inspiration.
