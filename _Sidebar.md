@@ -4,6 +4,7 @@
     * [Player Characters](./Player-Characters)
     * [Advanced (House) Rules](./Breckenridge-Isles:-The-Advanced-Rules)
     * [Breckenridge Isles: Breckenridge 6 Player Notes](./Breckenridge-6-Player-Notes)
+    * [The Journal of Captain Ro](./The-Journal-of-Captain-Ro)
 * Known Factions
   * [The Mithral Curtain](./The-Mithral-Curtain)
   * [Queen's Navy](./The-Queen's-Navy)
