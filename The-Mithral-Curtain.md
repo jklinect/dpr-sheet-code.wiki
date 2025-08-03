@@ -61,7 +61,7 @@ A standing force of elite warriors drawn from each member city, trained in Gaunt
 
 ---
 
-## Signatories
+## Signatories of The High Coucil
 
 - Dean of Students Greasy Peach, Breckenridge
 - Countess Elvira von Zarovich, Barovia
