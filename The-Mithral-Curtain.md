@@ -16,7 +16,7 @@ Though Netheril chooses neutrality, their honorable support during the Great Sun
 All signatory cities will permit open trade among themselves. Tariffs and import duties on Mithral Curtain goods will be abolished.
 
 **Merchant Protection Pact:**  
-Armed escorts, both naval and overland, will be coordinated to protect trade caravans and merchant fleets bearing the crest of the Curtain.
+Armed escorts, both naval and overland, will be coordinated to protect trade caravans and merchant fleets bearing the crest of the Curtain. All others may purchase said escorts for a nominal fee.
 
 **Resource Exchange:**
 - Gauntlgrym shall export mithral, adamantine, jewels, and enchanted arms.
@@ -61,7 +61,7 @@ A standing force of elite warriors drawn from each member city, trained in Gaunt
 
 ---
 
-## Signatories of The High Coucil
+## Signatories of The High Council
 
 - Dean of Students Greasy Peach, Breckenridge
 - Countess Elvira von Zarovich, Barovia
