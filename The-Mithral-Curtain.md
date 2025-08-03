@@ -19,11 +19,11 @@ All signatory cities will permit open trade among themselves. Tariffs and import
 Armed escorts, both naval and overland, will be coordinated to protect trade caravans and merchant fleets bearing the crest of the Curtain.
 
 **Resource Exchange:**
-- Gauntlgrym shall export mithral and enchanted arms.
-- Calimport shall provide spices, silks, and arcane texts from the Calim Desert.
-- Oakhurst shall supply lumber, medicinal herbs, and scouts.
-- Barovia shall contribute medicinal alchemy, rare wines, and darkwood.
-- Breckenridge shall offer stone, ore, and weathered warriors.
+- Gauntlgrym shall export mithral, adamantine, jewels, and enchanted arms.
+- Calimport shall provide spices, silks, shadow wares, and arcane texts from the Calim Desert.
+- Oakhurst shall supply lumber, medicinal herbs, beasts, and finely crafted items.
+- Barovia shall contribute medicinal alchemy, rare wines, darkwood, and strange oddities.
+- Breckenridge shall offer stone, ore, arcane knowledge, and armed services.
 
 ---
 
