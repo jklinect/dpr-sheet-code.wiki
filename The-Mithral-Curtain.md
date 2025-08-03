@@ -66,7 +66,7 @@ A standing force of elite warriors drawn from each member city, trained in Gaunt
 - Dean of Students Greasy Peach, Breckenridge
 - Countess Elvira von Zarovich, Barovia
 - Emir Salih al-Mazir, Calimport(Pawprint)
-- King Bruenor Battlehammer, Gauntlgrym
+- King Halvar Rockmantle, Gauntlgrym
 - Mayor Bradur, Oakhurst
 
 **Witnessed by:**
